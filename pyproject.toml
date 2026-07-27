@@ -1,0 +1,9 @@
+[project]
+name = "mcp-calculator"
+version = "0.1.0"
+description = "A simple calculator MCP server using the official mcp Python SDK"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.28.1",
+]
